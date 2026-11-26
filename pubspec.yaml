@@ -1,0 +1,16 @@
+name: w8_practice
+description: "W8 practice: lists, pass functions, lift state up."
+publish_to: 'none'
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.11.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/nishikawa.jpg
